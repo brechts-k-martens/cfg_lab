@@ -1,0 +1,7 @@
+# local ignores - brechts-k-martens
+*.tar.gz
+.env
+.env.*.local
+*.log
+.pytest_cache/
+.idea/
